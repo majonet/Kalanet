@@ -200,3 +200,37 @@ KalaNet was developed to practice and demonstrate:
 ## License
 
 No license file is currently included in this repository. Contact the author before reusing or redistributing the project.
+
+---
+
+## Repository information
+
+### About
+
+A C++17 and Qt desktop shopping application built around a TCP client–server architecture. KalaNet includes customer and administrator workflows for authentication, product listings and approval, shopping carts, wallet payments, and transaction management.
+
+**Website:** No project website is currently configured.
+
+**Topics:** `cpp` · `qt` · `qt-widgets` · `client-server` · `tcp-networking` · `network-programming` · `e-commerce` · `shopping-cart` · `qmake`
+
+### Resources
+
+- [README](https://github.com/majonet/Kalanet#readme)
+- [Repository activity](https://github.com/majonet/Kalanet/activity)
+- [Source code](https://github.com/majonet/Kalanet/tree/master)
+- [Issues](https://github.com/majonet/Kalanet/issues)
+
+### Repository statistics
+
+<p>
+  <a href="https://github.com/majonet/Kalanet/stargazers"><img src="https://img.shields.io/github/stars/majonet/Kalanet?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/majonet/Kalanet/watchers"><img src="https://img.shields.io/github/watchers/majonet/Kalanet?style=social" alt="GitHub watchers" /></a>
+  <a href="https://github.com/majonet/Kalanet/network/members"><img src="https://img.shields.io/github/forks/majonet/Kalanet?style=social" alt="GitHub forks" /></a>
+</p>
+
+### Releases
+
+[View all releases](https://github.com/majonet/Kalanet/releases)
+
+No releases have been published yet. When a tagged build is ready, you can [create a new release](https://github.com/majonet/Kalanet/releases/new).
+
