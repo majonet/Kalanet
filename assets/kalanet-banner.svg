@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460" role="img" aria-labelledby="title desc">
+  <title id="title">KalaNet — Client Server Shopping Application</title>
+  <desc id="desc">A modern navy and cyan technology banner with connected network nodes, a shopping interface, and server racks.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050d1d"/>
+      <stop offset=".55" stop-color="#081a35"/>
+      <stop offset="1" stop-color="#030916"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12365d"/>
+      <stop offset="1" stop-color="#08172d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#0891b2" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#0891b2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1440" height="460" rx="26" fill="url(#bg)"/>
+  <circle cx="720" cy="220" r="350" fill="url(#glow)"/>
+  <g stroke="#0ea5e9" stroke-opacity=".22" stroke-width="1.5" fill="none">
+    <path d="M0 110 165 65 310 150 455 75 590 125 720 48 865 125 1000 70 1140 148 1280 70 1440 110"/>
+    <path d="M0 330 155 390 315 310 465 390 600 322 740 408 885 326 1020 390 1170 310 1310 390 1440 330"/>
+    <path d="M165 65 155 390M310 150 315 310M455 75 465 390M590 125 600 322M865 125 885 326M1000 70 1020 390M1140 148 1170 310M1280 70 1310 390"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="165" cy="65" r="4"/><circle cx="310" cy="150" r="4"/><circle cx="455" cy="75" r="4"/>
+    <circle cx="590" cy="125" r="4"/><circle cx="720" cy="48" r="4"/><circle cx="865" cy="125" r="4"/>
+    <circle cx="1000" cy="70" r="4"/><circle cx="1140" cy="148" r="4"/><circle cx="1280" cy="70" r="4"/>
+    <circle cx="155" cy="390" r="4"/><circle cx="315" cy="310" r="4"/><circle cx="465" cy="390" r="4"/>
+    <circle cx="600" cy="322" r="4"/><circle cx="740" cy="408" r="4"/><circle cx="885" cy="326" r="4"/>
+    <circle cx="1020" cy="390" r="4"/><circle cx="1170" cy="310" r="4"/><circle cx="1310" cy="390" r="4"/>
+  </g>
+  <g transform="translate(86 155)">
+    <rect x="0" y="0" width="205" height="135" rx="12" fill="url(#panel)" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="14" y="14" width="177" height="104" rx="5" fill="#061225" stroke="#164e73"/>
+    <rect x="26" y="27" width="72" height="9" rx="4" fill="#0ea5e9" opacity=".9"/>
+    <rect x="26" y="45" width="145" height="5" rx="2" fill="#155e75"/>
+    <rect x="26" y="59" width="115" height="5" rx="2" fill="#155e75"/>
+    <rect x="26" y="78" width="36" height="25" rx="4" fill="#0e7490" opacity=".8"/>
+    <rect x="69" y="78" width="36" height="25" rx="4" fill="#164e63"/>
+    <rect x="112" y="78" width="59" height="25" rx="4" fill="#164e63"/>
+    <path d="M-16 140H221L203 155H3Z" fill="#0c2746" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <g transform="translate(1120 142)">
+    <rect x="0" y="0" width="205" height="64" rx="10" fill="url(#panel)" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="0" y="76" width="205" height="64" rx="10" fill="url(#panel)" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="0" y="152" width="205" height="64" rx="10" fill="url(#panel)" stroke="#38bdf8" stroke-width="2"/>
+    <g fill="#0ea5e9"><rect x="18" y="17" width="92" height="6" rx="3"/><rect x="18" y="30" width="64" height="6" rx="3"/><rect x="18" y="93" width="92" height="6" rx="3"/><rect x="18" y="106" width="64" height="6" rx="3"/><rect x="18" y="169" width="92" height="6" rx="3"/><rect x="18" y="182" width="64" height="6" rx="3"/></g>
+    <g fill="#67e8f9"><circle cx="172" cy="32" r="5"/><circle cx="172" cy="108" r="5"/><circle cx="172" cy="184" r="5"/></g>
+  </g>
+  <g text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="720" y="207" font-size="88" font-weight="800" letter-spacing="8" fill="#f8fafc">KALA<tspan fill="#22d3ee">NET</tspan></text>
+    <text x="720" y="254" font-size="23" font-weight="500" letter-spacing="7" fill="#bae6fd">CLIENT · SERVER · E-COMMERCE</text>
+    <path d="M420 280H1020" stroke="url(#cyan)" stroke-width="2" opacity=".8"/>
+    <text x="720" y="325" font-size="17" letter-spacing="3" fill="#94a3b8">BUILT WITH C++ AND QT</text>
+  </g>
+  <g fill="none" stroke="#22d3ee" stroke-opacity=".5" stroke-width="2">
+    <circle cx="720" cy="112" r="8"/><circle cx="720" cy="112" r="24"/><circle cx="720" cy="112" r="42" stroke-opacity=".2"/>
+  </g>
+</svg>
